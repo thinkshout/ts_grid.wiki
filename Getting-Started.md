@@ -3,11 +3,11 @@
 
 * `cd web/themes`
 * `mkdir custom`
-* `git clone git@github.com:thinkshout/thinkbase.git project_name` (replacing the "project_name" with your own theme directory name).
-* `rm -rf web/themes/custom/project_name/.git` (this removes the `.git` file, thus severing the remote GitHub connection from the thinkbase repo so it can be tied to the project's remote GitHub connection).
-* Rename any instances of "thinkbase" with your project's theme name, files and content within files.
+* `git clone git@github.com:thinkshout/ts_grid.git project_name` (replacing the "project_name" with your own theme directory name).
+* `rm -rf web/themes/custom/project_name/.git` (this removes the `.git` file, thus severing the remote GitHub connection from the ts_grid repo so it can be tied to the project's remote GitHub connection).
+* Rename any instances of "ts_grid" with your project's theme name, files and content within files.
 * Carefully inspect each file, remove any unnecessary files or code, and edit items like descriptions and such. 
-  * For example: regions are specified in the `thinkbase.info.yml` file. These regions will likely be different from project to project.
+  * For example: regions are specified in the `ts_grid.info.yml` file. These regions will likely be different from project to project.
 
 ### Set your custom theme as the default theme:
 
