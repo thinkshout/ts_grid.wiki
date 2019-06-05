@@ -64,6 +64,6 @@ Once `npm run start:dev` is run, go to your project's local url, make an obvious
 - Run `npm run start -- --proxy=http://drupal.localhost/` to start a
   development server, where `drupal.localhost` is the domain of your local site.
 - Run `npm run start:dev` to run a development server using the development
-  webpack mode.
+  webpack mode. **Note: Do not commit changes from development mode! Commit changes from `npm run build` instead.**
 - Run `npm run prettier` to fix styling errors in js/scss files. This is ran
   automatically if you commit files while inside the theme directory.
