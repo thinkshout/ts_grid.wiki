@@ -3,6 +3,7 @@
 
 * `cd web/themes`
 * `mkdir custom`
+* `cd custom`
 * `git clone git@github.com:thinkshout/ts_grid.git project_name` (replacing the "project_name" with your own theme directory name).
 * `rm -rf web/themes/custom/project_name/.git` (this removes the `.git` file, thus severing the remote GitHub connection from the ts_grid repo so it can be tied to the project's remote GitHub connection).
 * Rename any instances of "ts_grid" with your project's theme name, files and content within files.
