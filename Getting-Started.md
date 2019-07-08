@@ -33,6 +33,8 @@ In the theme root add the following directory and files:
 `dist\main.css`
 `dist\main.min.js`
 
+Run `npm run build` to see if the new theme applies. Note: You may need to remove `@import 'components/*;` from the `style.scss` file, and create a `global` directory for any free floating files in the `components` folder. `@import "components/*/*";` will work just fine. 
+
 Remove the old theme from the project:
 * Remove the following files:
   * `Gemfile`
