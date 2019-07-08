@@ -52,6 +52,8 @@ css:
     dist/main.min.js: {}
 ```
 
+Add `*/dist/*` to the list of ignored files in the `.circleci/config.yml` file.
+
 Follow the setup instructions below.
 Once `npm run start:dev` is run, go to your project's local url, make an obvious change in a sass file and watch the style change upon auto refresh.
 
