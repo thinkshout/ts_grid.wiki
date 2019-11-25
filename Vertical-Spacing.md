@@ -13,6 +13,7 @@ If an Unfriendly block follows a Friendly block, the space between the two is re
 ![](https://user-images.githubusercontent.com/6893715/69562750-ace42300-0f64-11ea-9fed-b0de38a48c1f.jpg)
 
 If an Unfriendly block follows a Lovey block, equal space is kept on either side of the Unfriendly block:
+
 ![](https://user-images.githubusercontent.com/6893715/69562749-ace42300-0f64-11ea-8305-5f602ca71d6b.jpg)
 
 A Friendly block follows a Lovey block is themed like so:
