@@ -7,7 +7,7 @@ Unfriendly blocks are themed to provide even more space between stacked elements
 ![](https://user-images.githubusercontent.com/6893715/69567111-81196b00-0f6d-11ea-8280-8abf1b77779f.png)
 
 Lovey blocks are themed to stack together with no space between them (screenshot from HSUS):
-https://user-images.githubusercontent.com/6893715/69563554-2e888080-0f66-11ea-8c2b-a85475a47d71.png
+![](https://user-images.githubusercontent.com/6893715/69563554-2e888080-0f66-11ea-8c2b-a85475a47d71.png)
 
 If an Unfriendly block follows a Friendly block, the space between the two is reduced by the amount assigned to the gutter variable:
 ![](https://user-images.githubusercontent.com/6893715/69562750-ace42300-0f64-11ea-9fed-b0de38a48c1f.jpg)
