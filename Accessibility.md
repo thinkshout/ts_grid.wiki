@@ -15,7 +15,7 @@ mixin to assist with that.
 allows us to hide the text while still leaving it accessible for screenreaders
 and other web accessible tools. Example: `@include hide;`
 
-### Making accessible clickable cards
+### Making accessible clickable cards (ToDo - deprecate this in favor of aria-hidden="true" and tabindex=-1 for duplicate links)
 
 This theme provides Javascript which allows you to proxy clicks between
 children of a parent element.
