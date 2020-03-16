@@ -110,6 +110,18 @@ The `flex-grid-wrapper()` mixin is to be applied on the parent wrapper to the
 grid items and takes two parameters: 1. $justify (justify-content) and 2. 
 $bp-start which determines when to apply `display: flex`.
 
+```
+// Example:
+.items-container {
+    @include flex-grid-wrapper(center, $ph);
+    
+    .items {
+         @include flex-grid-item();
+    }
+}
+```
+
+
 `flex-grid-wrapper` uses another mixin called `margin-gutter` which handles the
 spaces between these elements and takes three parameters: 1. $side which side of
 the element to apply the gutter, 2. $half if the themer wants to cut the
